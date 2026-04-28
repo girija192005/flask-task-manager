@@ -1,0 +1,106 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f2f5;
+    color: #333;
+}
+
+nav {
+    background: #2c3e50;
+    color: white;
+    padding: 14px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-brand { font-size: 1.2rem; font-weight: bold; }
+.nav-links a { color: #ecf0f1; margin-left: 16px; text-decoration: none; }
+.nav-links span { color: #bdc3c7; }
+
+.container { max-width: 700px; margin: 40px auto; padding: 0 20px; }
+
+.flash {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+    padding: 10px 16px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.auth-box {
+    background: white;
+    padding: 36px;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    max-width: 420px;
+    margin: 0 auto;
+}
+.auth-box h2 { margin-bottom: 24px; color: #2c3e50; }
+.auth-box p { margin-top: 16px; font-size: 0.9rem; }
+
+.form-group { margin-bottom: 16px; }
+.form-group label { display: block; margin-bottom: 6px; font-weight: 600; font-size: 0.9rem; }
+.form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+.error { color: red; font-size: 0.8rem; }
+
+.btn {
+    background: #2c3e50;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    margin-top: 6px;
+}
+.btn:hover { background: #1a252f; }
+
+.dashboard h2 { margin-bottom: 20px; color: #2c3e50; }
+
+.add-form { margin-bottom: 28px; }
+.add-row { display: flex; gap: 10px; }
+.task-input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.task-list { list-style: none; }
+.task-item {
+    background: white;
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+.task-item.done .task-title {
+    text-decoration: line-through;
+    color: #aaa;
+}
+.task-actions { display: flex; gap: 8px; }
+
+.btn-sm {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    text-decoration: none;
+    font-weight: 600;
+}
+.btn-complete { background: #d4edda; color: #155724; }
+.btn-edit { background: #fff3cd; color: #856404; }
+.btn-delete { background: #f8d7da; color: #721c24; }
+
+.empty { color: #999; text-align: center; margin-top: 30px; }
